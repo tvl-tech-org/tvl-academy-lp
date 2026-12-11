@@ -42,12 +42,15 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": "https://alexandrudan.com/#person",
     "name": "Alexandru Dan",
     "url": "https://academy.tvl.tech/en/about/alexandru-dan/",
     "image": "https://academy.tvl.tech/images/alex-dan.png",
     "jobTitle": "CEO TVL Tech · Lead Trainer TVL Academy · AI Researcher",
     "description": "Over 15 years of experience in artificial intelligence. Creator of the CROTATFC prompting framework, Generative AI lecturer at ASE Bucharest, former AI researcher in Luxembourg and founder of eMAG's technical academy.",
     "worksFor": {
+      "@id": "https://www.tvl.tech/#organization",
+      "sameAs": ["https://www.tvl.tech/", "https://tvltech.lu/", "https://www.tvl.technology/"],
       "@type": "Organization",
       "name": "TVL Tech",
       "url": "https://tvl.tech"
@@ -71,6 +74,8 @@
       { "@type": "Organization", "name": "NATO DIANA" }
     ],
     "sameAs": [
+      "https://alexandrudan.com/",
+      "https://www.wikidata.org/wiki/Q141017681",
       "https://www.linkedin.com/in/alexandrudan/",
       "https://republica.ro/autor/alexandrudan_2",
       "https://www.zf.ro/zf-24/zf-live-alexandru-dan-22443619",
@@ -80,16 +85,60 @@
   }
   </script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      { "@type": "Question", "name": "Who is Alexandru Dan?", "acceptedAnswer": { "@type": "Answer", "text": "Alexandru Dan is the CEO of TVL Tech and lead trainer at TVL Academy, with more than 15 years in artificial intelligence. He is the creator of the CROTATFC prompting framework and a Generative AI lecturer at ASE Bucharest and Cyber Smart Academy." } },
-      { "@type": "Question", "name": "What is the CROTATFC framework?", "acceptedAnswer": { "@type": "Answer", "text": "CROTATFC is the prompting framework Alexandru Dan created and teaches. It gives teams a repeatable structure for writing prompts, and it is the basis of the first session of the TVL Academy program." } },
-      { "@type": "Question", "name": "Where does he teach?", "acceptedAnswer": { "@type": "Answer", "text": "He teaches Generative AI at ASE Bucharest and Cyber Smart Academy, and delivers the TVL Academy program inside companies across Romania and Europe." } },
-      { "@type": "Question", "name": "Can I book Alexandru Dan for training or consulting?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. He leads TVL's training and advisory work. The fastest way to start is a 30-minute call to see whether the program or a consulting engagement fits your company." } }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who is Alexandru Dan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Alexandru Dan is the CEO of TVL Tech and lead trainer at TVL Academy, with more than 15 years in artificial intelligence. He is the creator of the CROTATFC prompting framework and a Generative AI lecturer at ASE Bucharest and Cyber Smart Academy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the CROTATFC framework?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CROTATFC is the prompting framework Alexandru Dan created and teaches. It gives teams a repeatable structure for writing prompts, and it is the basis of the first session of the TVL Academy program."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where does he teach?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "He teaches Generative AI at ASE Bucharest and Cyber Smart Academy, and delivers the TVL Academy program inside companies across Romania and Europe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I book Alexandru Dan for training or consulting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. He leads TVL's training and advisory work. The fastest way to start is a 30-minute call to see whether the program or a consulting engagement fits your company."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Alexandru Dan's official website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "alexandrudan.com. It has his full profile, his keynote topics for conferences, and his AI and EU AI Act consulting services in Romania."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which company is behind TVL Tech?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "TVL Tech is a registered trademark of Triumvirate Labs SRL, a company registered in Romania and co-founded by Alexandru Dan, Liviu Marin and Valentin Bica."
+      }
+    }
+  ]
+}
   </script>
   <script type="application/ld+json">
   {
@@ -206,6 +255,8 @@
     /* FAQ */
     .ad-faq { max-width: 1180px; margin: 0 auto; padding: 88px 24px; }
     .ad-faq h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(24px, 3vw, 32px); letter-spacing: -.02em; color: var(--text); margin: 0 0 26px; }
+    #official-site { padding-top: 0; }
+    .ad-official-intro { max-width: 760px; margin: -12px 0 28px; font-size: 16px; line-height: 1.65; color: var(--text-sec); }
     .ad-faq-item { display: grid; grid-template-columns: .82fr 1.18fr; gap: 34px; padding: 26px 0; border-top: 1px solid #e6e1db; }
     .ad-faq-item:last-child { border-bottom: 1px solid #e6e1db; }
     .ad-faq-item h3 { font-family: var(--font-display); font-weight: 700; font-size: 19px; line-height: 1.3; color: var(--text); margin: 0; }
@@ -448,6 +499,37 @@
     </div>
   </section>
 
+  <!-- OFFICIAL SITE -->
+  <section class="ad-press" id="official-site">
+    <div class="ad-press-inner ad-reveal">
+      <span class="ad-eyebrow">Official website</span>
+      <h2>Full profile on alexandrudan.com</h2>
+      <p class="ad-official-intro">Alexandru co-founded Triumvirate Labs SRL, the company registered in Romania that owns the TVL Tech registered trademark, together with Liviu Marin and Valentin Bica. His official website has his full profile, his keynote topics for conferences, and his AI and EU AI Act consulting services.</p>
+      <div class="ad-press-grid">
+        <a class="ad-press-card" href="https://alexandrudan.com/">
+          <span class="dot" aria-hidden="true"></span>
+          <span class="m"><span class="pub">alexandrudan.com</span><span class="desc">Official website and full profile</span></span>
+          <span class="arw" aria-hidden="true">→</span>
+        </a>
+        <a class="ad-press-card" href="https://alexandrudan.com/speaking-workshops.html">
+          <span class="dot" aria-hidden="true"></span>
+          <span class="m"><span class="pub">AI keynote speaker</span><span class="desc">Keynotes and workshops for conferences</span></span>
+          <span class="arw" aria-hidden="true">→</span>
+        </a>
+        <a class="ad-press-card" href="https://alexandrudan.com/eu-ai-act-consultant-romania/">
+          <span class="dot" aria-hidden="true"></span>
+          <span class="m"><span class="pub">EU AI Act consultant</span><span class="desc">AI Act readiness for companies in Romania</span></span>
+          <span class="arw" aria-hidden="true">→</span>
+        </a>
+        <a class="ad-press-card" href="https://alexandrudan.com/ai-consultant-romania/">
+          <span class="dot" aria-hidden="true"></span>
+          <span class="m"><span class="pub">AI consultant in Romania</span><span class="desc">AI strategy, agents and implementation</span></span>
+          <span class="arw" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- CTA -->
   <section class="ad-cta">
     <div class="ad-cta-inner ad-reveal">
@@ -479,6 +561,14 @@
       <div class="ad-faq-item">
         <h3>Can I book him for training or consulting?</h3>
         <p>Yes. He leads TVL's training and advisory work. The fastest way to start is a 30-minute call to see whether the program or a consulting engagement fits your company.</p>
+      </div>
+      <div class="ad-faq-item">
+        <h3>What is Alexandru Dan's official website?</h3>
+        <p>alexandrudan.com. It has his full profile, his keynote topics for conferences, and his AI and EU AI Act consulting services in Romania.</p>
+      </div>
+      <div class="ad-faq-item">
+        <h3>Which company is behind TVL Tech?</h3>
+        <p>TVL Tech is a registered trademark of Triumvirate Labs SRL, a company registered in Romania and co-founded by Alexandru Dan, Liviu Marin and Valentin Bica.</p>
       </div>
     </div>
   </section>
