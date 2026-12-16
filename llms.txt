@@ -18,6 +18,10 @@ Beyond the training program, TVL offers advisory services for companies adopting
 - [Conformitate EU AI Act (RO)](https://academy.tvl.tech/ro/servicii/conformitate-eu-ai-act/): Romanian version of the EU AI Act compliance service.
 - [AI strategy and adoption (EN)](https://academy.tvl.tech/en/services/ai-strategy/): advisory service that identifies and prioritizes AI use cases by impact and risk, produces a 90-day adoption roadmap, and defines a human-and-agent operating model teams can run.
 - [Strategie și adopție AI (RO)](https://academy.tvl.tech/ro/servicii/strategie-ai/): Romanian version of the AI strategy and adoption service.
+- [AI course for managers (EN)](https://academy.tvl.tech/en/ai-course-for-managers/): three practical modules of 3 hours for 10 to 20 managers: AI foundations; applied work with projects, skills and agents (Claude in the standard version); then strategy, governance, EU AI Act readiness and an action plan for the next 90 days. Online or on site, in English or Romanian, over two to four weeks. Taught by Alexandru Dan.
+- [Curs AI pentru management (RO)](https://academy.tvl.tech/ro/curs-ai-management/): Romanian version of the AI course for managers.
+- [AI course for boards (EN)](https://academy.tvl.tech/en/ai-course-for-boards/): course for members of boards of directors or supervisory boards and the executives who report to them: generative AI in plain language, mandate and risk appetite, EU AI Act duties, oversight, AI portfolio and reporting to the board. Format agreed with each board. Taught by Alexandru Dan.
+- [Curs AI pentru board (RO)](https://academy.tvl.tech/ro/curs-ai-board/): Romanian version of the AI course for boards.
 
 ## Articles
 - [EU AI Act: ce trebuie să demonstreze companiile despre angajați (RO)](https://academy.tvl.tech/ro/blog/eu-ai-act-angajati/): explains the "AI literacy" obligation in Article 4 of the EU AI Act (in force since 2 February 2025) — what "sufficient" means, what the law does not require (no specific certificate, no separate fixed fine), and how a company can demonstrate compliance.
